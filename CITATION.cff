@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use LGRL in your research, please cite the ICML 2026 paper."
+type: software
+title: "LGRL"
+authors:
+  - name: HorizonAILab
+repository-code: "https://github.com/HorizonAILab/LGRL"
+url: "https://proceedings.mlr.press/v306/li26cg.html"
+preferred-citation:
+  type: conference-paper
+  title: "Label-Guided Representation Learning for Incomplete Multi-View Multi-Label Classification"
+  authors:
+    - family-names: Li
+      given-names: Yang
+    - family-names: Li
+      given-names: Quanjiang
+    - family-names: Luo
+      given-names: Tingjin
+  collection-title: "Proceedings of the 43rd International Conference on Machine Learning"
+  conference:
+    name: "International Conference on Machine Learning (ICML 2026)"
+  volume: 306
+  start: 67904
+  end: 67927
+  year: 2026
+  publisher:
+    name: PMLR
+  url: "https://proceedings.mlr.press/v306/li26cg.html"
